@@ -23,7 +23,7 @@ app.MapGet("/weatherforecast", () =>
         .ToArray();
     return forecast;
 });
-app.MapGet("/weatherforecast3", () =>
+app.MapGet("/weatherforecast2", () =>
 {
     var forecast = Enumerable.Range(1, 5).Select(index =>
         new WeatherForecast
