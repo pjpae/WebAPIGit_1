@@ -1,0 +1,6 @@
+@WebAPIGit_1_HostAddress = http://localhost:5217
+
+GET {{WebAPIGit_1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
