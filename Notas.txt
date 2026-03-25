@@ -14,3 +14,16 @@ Definir como terminal predefinido (opcional)
 Clicar OK
 -----------------------------------------------
 
+Git Bash 2:
+--------
+Tools → Options → Environment → Terminal
+Clicar em "Add"
+
+Name: Git Bash
+Shell location: C:\Program Files\Git\bin\bash.exe
+Arguments: --login -i
+
+Definir como terminal predefinido (opcional)
+Clicar OK
+-----------------------------------------------
+
